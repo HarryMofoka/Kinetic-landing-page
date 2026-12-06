@@ -1,0 +1,47 @@
+{
+  "depositAmount": 1000,
+  "depositTerms": "Fully refundable for 30 days",
+  "models": [
+    {
+      "id": "x1",
+      "name": "Kinetic Model X1",
+      "tagline": "Flagship Grand Touring Electric Sedan",
+      "basePrice": 84000,
+      "range": "540 mi EPA",
+      "zeroToSixty": "2.1 s",
+      "power": "1,020 hp Dual-Motor AWD",
+      "finishes": [
+        { "id": "obsidian-pearl", "name": "Obsidian Pearl", "hex": "#18181b", "priceDelta": 0 },
+        { "id": "glacial-silver", "name": "Glacial Silver", "hex": "#cbd5e1", "priceDelta": 1800 },
+        { "id": "aegean-slate", "name": "Aegean Slate", "hex": "#334155", "priceDelta": 2400 },
+        { "id": "solar-bronze", "name": "Solar Bronze", "hex": "#92400e", "priceDelta": 3200 }
+      ]
+    },
+    {
+      "id": "gt",
+      "name": "Kinetic Model GT",
+      "tagline": "Track-Tuned Tri-Motor Coupe",
+      "basePrice": 118000,
+      "range": "460 mi EPA",
+      "zeroToSixty": "1.8 s",
+      "power": "1,400 hp Tri-Motor Torque Vectoring",
+      "finishes": [
+        { "id": "obsidian-pearl", "name": "Obsidian Pearl", "hex": "#18181b", "priceDelta": 0 },
+        { "id": "crimson-alloy", "name": "Crimson Alloy", "hex": "#991b1b", "priceDelta": 3000 }
+      ]
+    },
+    {
+      "id": "u",
+      "name": "Kinetic Model U",
+      "tagline": "All-Terrain Electric Utility SUV",
+      "basePrice": 92000,
+      "range": "490 mi EPA",
+      "zeroToSixty": "2.8 s",
+      "power": "910 hp Adaptive Air AWD",
+      "finishes": [
+        { "id": "obsidian-pearl", "name": "Obsidian Pearl", "hex": "#18181b", "priceDelta": 0 },
+        { "id": "alpine-moss", "name": "Alpine Moss", "hex": "#14532d", "priceDelta": 2200 }
+      ]
+    }
+  ]
+}
