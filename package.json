@@ -1,0 +1,14 @@
+{
+  "name": "kinetic-landing-page",
+  "version": "2.0.0",
+  "description": "KINETIC Motors — Multi-page electric vehicle showcase with template build pipeline, unified 2-step reservation configurator, strict CSP headers, and automated tests.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "node --check scripts/build.mjs && node --check js/main.js && node --check tests/kinetic.test.mjs",
+    "test": "node --test tests/kinetic.test.mjs",
+    "serve": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
